@@ -99,7 +99,6 @@ An internet connection is needed because price data and news are fetched live.
 |---|---|---|
 | **Sana Ullah** | 42051 | Lead Developer, ML Model |
 | **Hasna Ishtiaq** | 42013 | ML Engineer, Feature Engineering |
-| **Jaweria Shakoor** | -- | Frontend, UI, Portfolio |
 
 ## Disclaimer
 
